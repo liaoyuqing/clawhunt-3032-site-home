@@ -1,0 +1,16 @@
+{
+  "performance": 97,
+  "accessibility": 96,
+  "bestPractices": 96,
+  "seo": 100,
+  "metrics": {
+    "firstContentfulPaint": "0.8 s",
+    "largestContentfulPaint": "1.5 s",
+    "totalBlockingTime": "190 ms",
+    "cumulativeLayoutShift": "0.004",
+    "speedIndex": "0.8 s"
+  },
+  "formFactor": "mobile",
+  "lighthouseVersion": "12.8.2",
+  "url": "http://127.0.0.1:3032/"
+}

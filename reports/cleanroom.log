@@ -1,0 +1,26 @@
+﻿# 干净目录复跑：从源码副本重新安装依赖 → 类型检查 → 单测 → 构建
+# source: E:\AI接单\Clawhunt-5\delivery\work\3032（排除 node_modules/.next/.git 的 robocopy 副本）
+# clean:  E:\AI接单\tools\_tmp\3032-cleanroom
+# started/finished: 2026-12-09T15:36:47Z / 2026-12-09T15:40:1xZ
+
+$ npm ci --no-audit --no-fund
+added 379 packages in 2m
+INSTALL_EXIT=0
+
+$ npx --no-install tsc --noEmit
+TSC_EXIT=0
+
+$ npx --no-install vitest run
+ ✓ tests/reduced-motion.test.tsx (2 tests) 154ms
+ ✓ tests/home-page.test.tsx (6 tests) 52ms
+ Test Files  4 passed (4)
+      Tests  14 passed (14)
+TEST_EXIT=0
+
+$ npx --no-install next build
+ ✓ Generating static pages (6/6)
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+BUILD_EXIT=0
+
+# 结论：干净目录（无 node_modules/.next）从 npm ci 起全部 EXIT=0，14/14 用例通过，构建产出 6 条路由。

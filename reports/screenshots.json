@@ -1,0 +1,124 @@
+{
+  "base": "http://127.0.0.1:3032",
+  "generatedAt": "2026-12-09T15:29:55.920Z",
+  "results": [
+    {
+      "breakpoint": "375",
+      "status": 200,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "bodyScrollWidth": 375,
+      "overflowX": false,
+      "offenders": [],
+      "offscreenLeft": [
+        {
+          "tag": "a",
+          "cls": "skip-link",
+          "left": -9999,
+          "right": -9871
+        }
+      ],
+      "docHeight": 4046,
+      "sectionOrder": [
+        "section-hero",
+        "section-highlight_stats",
+        "section-featured_events",
+        "section-space_teaser",
+        "section-join_cta"
+      ],
+      "consoleErrors": [],
+      "file": "reports/screenshots/home-375.png"
+    },
+    {
+      "breakpoint": "768",
+      "status": 200,
+      "clientWidth": 768,
+      "scrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "overflowX": false,
+      "offenders": [],
+      "offscreenLeft": [
+        {
+          "tag": "a",
+          "cls": "skip-link",
+          "left": -9999,
+          "right": -9871
+        }
+      ],
+      "docHeight": 5225,
+      "sectionOrder": [
+        "section-hero",
+        "section-highlight_stats",
+        "section-featured_events",
+        "section-space_teaser",
+        "section-join_cta"
+      ],
+      "consoleErrors": [],
+      "file": "reports/screenshots/home-768.png"
+    },
+    {
+      "breakpoint": "1280",
+      "status": 200,
+      "clientWidth": 1280,
+      "scrollWidth": 1280,
+      "bodyScrollWidth": 1280,
+      "overflowX": false,
+      "offenders": [],
+      "offscreenLeft": [
+        {
+          "tag": "a",
+          "cls": "skip-link",
+          "left": -9999,
+          "right": -9871
+        }
+      ],
+      "docHeight": 2298,
+      "sectionOrder": [
+        "section-hero",
+        "section-highlight_stats",
+        "section-featured_events",
+        "section-space_teaser",
+        "section-join_cta"
+      ],
+      "consoleErrors": [],
+      "file": "reports/screenshots/home-1280.png"
+    },
+    {
+      "breakpoint": "1920",
+      "status": 200,
+      "clientWidth": 1920,
+      "scrollWidth": 1920,
+      "bodyScrollWidth": 1920,
+      "overflowX": false,
+      "offenders": [],
+      "offscreenLeft": [
+        {
+          "tag": "a",
+          "cls": "skip-link",
+          "left": -9999,
+          "right": -9871
+        }
+      ],
+      "docHeight": 2325,
+      "sectionOrder": [
+        "section-hero",
+        "section-highlight_stats",
+        "section-featured_events",
+        "section-space_teaser",
+        "section-join_cta"
+      ],
+      "consoleErrors": [],
+      "file": "reports/screenshots/home-1920.png"
+    }
+  ],
+  "degraded": {
+    "sections": [
+      "section-hero",
+      "section-join_cta"
+    ],
+    "degradedAttr": "highlight_stats",
+    "hasEventsHeading": false,
+    "hasEmptyGrid": 0,
+    "pageErrors": []
+  }
+}

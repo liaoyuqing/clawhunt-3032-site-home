@@ -1,0 +1,20 @@
+﻿# AC3 prefers-reduced-motion 下数字不播放动画（单元测试）
+# cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
+# started: 2026-12-09T15:31:05.826Z
+
+$ npx --no-install vitest run tests/reduced-motion.test.tsx --reporter=verbose
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt-5/delivery/work/3032
+
+ ✓ tests/reduced-motion.test.tsx > prefers-reduced-motion: reduce > 计数组件直接显示终值，不请求动画帧、不注册 IntersectionObserver
+ ✓ tests/reduced-motion.test.tsx > prefers-reduced-motion: reduce > 未开启减少动态效果时，进入视口后才启动动画帧
+
+ Test Files  1 passed (1)
+      Tests  2 passed (2)
+   Start at  23:31:08
+   Duration  8.56s (transform 431ms, setup 476ms, collect 446ms, tests 88ms, environment 1.10s, prepare 196ms)
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+EXIT_CODE=0
+
+# finished: 2026-12-09T15:31:19.297Z

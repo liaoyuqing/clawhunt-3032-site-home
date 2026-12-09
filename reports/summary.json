@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-12-09T15:34:01.828Z",
+  "workdir": "E:\\AI接单\\Clawhunt-5\\delivery\\work\\3032",
+  "acs": [
+    {
+      "id": "AC1",
+      "criterion": "375、768、1280、1920 四个宽度的首页截图均无内容溢出",
+      "command": "node tools/shoot.mjs",
+      "exitCode": 0,
+      "evidence": [
+        "reports/ac1.log",
+        "reports/screenshots.json",
+        "reports/screenshots/home-375.png",
+        "reports/screenshots/home-768.png",
+        "reports/screenshots/home-1280.png",
+        "reports/screenshots/home-1920.png",
+        "reports/har/home-375.har",
+        "reports/har/home-768.har",
+        "reports/har/home-1280.har",
+        "reports/har/home-1920.har"
+      ],
+      "conclusion": "PASS：四档 viewport 下 documentElement.scrollWidth === clientWidth，向右越界元素 0 个，控制台报错 0 条",
+      "detail": [
+        {
+          "breakpoint": "375",
+          "status": 200,
+          "clientWidth": 375,
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "overflowX": false,
+          "offenders": 0,
+          "consoleErrors": 0,
+          "screenshot": "reports/screenshots/home-375.png"
+        },
+        {
+          "breakpoint": "768",
+          "status": 200,
+          "clientWidth": 768,
+          "scrollWidth": 768,
+          "bodyScrollWidth": 768,
+          "overflowX": false,
+          "offenders": 0,
+          "consoleErrors": 0,
+          "screenshot": "reports/screenshots/home-768.png"
+        },
+        {
+          "breakpoint": "1280",
+          "status": 200,
+          "clientWidth": 1280,
+          "scrollWidth": 1280,
+          "bodyScrollWidth": 1280,
+          "overflowX": false,
+          "offenders": 0,
+          "consoleErrors": 0,
+          "screenshot": "reports/screenshots/home-1280.png"
+        },
+        {
+          "breakpoint": "1920",
+          "status": 200,
+          "clientWidth": 1920,
+          "scrollWidth": 1920,
+          "bodyScrollWidth": 1920,
+          "overflowX": false,
+          "offenders": 0,
+          "consoleErrors": 0,
+          "screenshot": "reports/screenshots/home-1920.png"
+        }
+      ]
+    },
+    {
+      "id": "AC2",
+      "criterion": "把 mock 中 featured_events 置为 null 后页面正常渲染且不出现活动区块（测试）",
+      "command": "npx --no-install vitest run tests/home-page.test.tsx --reporter=verbose",
+      "exitCode": 0,
+      "evidence": [
+        "reports/ac2.log",
+        "tests/home-page.test.tsx",
+        "app/page.tsx",
+        "lib/sections.ts",
+        "reports/screenshots/home-degraded-1280.png"
+      ],
+      "conclusion": "PASS：6 个用例通过；其中「featured_events 为 null 时不渲染活动区块，其余区块照常输出」断言 DOM 中不存在 section-featured_events / event-card / href=\"/events/",
+      "detail": {
+        "cases": [
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > 区块顺序为 hero → highlight_stats → featured_events → space_teaser → join_cta",
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > featured_events 为 null 时不渲染活动区块，其余区块照常输出",
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > 区块键出现在 degraded 列表时隐藏该区块",
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > 空活动列表同样不渲染活动区块（无空壳）",
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > hero 背景图为优先加载（eager + fetchpriority=high）",
+          "✓ tests/home-page.test.tsx > 首页静态渲染 > 活动卡片与空间卡片链接指向详情路由"
+        ],
+        "degradedPreview": {
+          "sections": [
+            "section-hero",
+            "section-join_cta"
+          ],
+          "degradedAttr": "highlight_stats",
+          "hasEventsHeading": false,
+          "hasEmptyGrid": 0,
+          "pageErrors": []
+        }
+      }
+    },
+    {
+      "id": "AC3",
+      "criterion": "开启 prefers-reduced-motion 时数字不播放动画（测试通过）",
+      "command": "npx --no-install vitest run tests/reduced-motion.test.tsx --reporter=verbose",
+      "exitCode": 0,
+      "evidence": [
+        "reports/ac3.log",
+        "tests/reduced-motion.test.tsx",
+        "components/CountUp.tsx"
+      ],
+      "conclusion": "PASS：reduce 用例断言显示终值 1,860、data-animated=false、requestAnimationFrame 调用 0 次、IntersectionObserver.observe 调用 0 次",
+      "detail": {
+        "cases": [
+          "✓ tests/reduced-motion.test.tsx > prefers-reduced-motion: reduce > 计数组件直接显示终值，不请求动画帧、不注册 IntersectionObserver",
+          "✓ tests/reduced-motion.test.tsx > prefers-reduced-motion: reduce > 未开启减少动态效果时，进入视口后才启动动画帧"
+        ]
+      }
+    },
+    {
+      "id": "AC4",
+      "criterion": "Lighthouse 移动端 Performance 分数不低于 85（附报告）",
+      "command": "node tools/lighthouse.mjs",
+      "exitCode": 0,
+      "evidence": [
+        "reports/ac4.log",
+        "reports/lighthouse-mobile.report.json",
+        "reports/lighthouse-mobile.report.html",
+        "reports/lighthouse-summary.json"
+      ],
+      "conclusion": "PASS：移动端 Performance=97（阈值 85），Accessibility=96，BestPractices=96，SEO=100",
+      "detail": {
+        "performance": 97,
+        "accessibility": 96,
+        "bestPractices": 96,
+        "seo": 100,
+        "metrics": {
+          "firstContentfulPaint": "0.8 s",
+          "largestContentfulPaint": "1.5 s",
+          "totalBlockingTime": "190 ms",
+          "cumulativeLayoutShift": "0.004",
+          "speedIndex": "0.8 s"
+        },
+        "formFactor": "mobile",
+        "lighthouseVersion": "12.8.2",
+        "url": "http://127.0.0.1:3032/",
+        "threshold": 85
+      }
+    },
+    {
+      "id": "AC5",
+      "criterion": "工程门禁：TypeScript 严格模式类型检查、全量单测、生产构建",
+      "command": "npm run typecheck && npm test && npm run build",
+      "exitCode": 0,
+      "evidence": [
+        "reports/ac5.log"
+      ],
+      "conclusion": "PASS：tsc --noEmit / vitest run(14) / next build 全部 EXIT=0",
+      "detail": {
+        "tail": [
+          "EXIT_CODE=0",
+          "      Tests  14 passed (14)",
+          "EXIT_CODE=0",
+          " ✓ Compiled successfully",
+          "Route (app)                              Size     First Load JS",
+          "EXIT_CODE=0"
+        ]
+      }
+    }
+  ]
+}

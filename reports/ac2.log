@@ -1,0 +1,24 @@
+﻿# AC2 featured_events=null 时页面正常渲染且不出现活动区块（单元测试 + degraded 预览页取证）
+# cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
+# started: 2026-12-09T15:29:56.304Z
+
+$ npx --no-install vitest run tests/home-page.test.tsx --reporter=verbose
+
+ RUN  v2.1.9 E:/AI接单/Clawhunt-5/delivery/work/3032
+
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > 区块顺序为 hero → highlight_stats → featured_events → space_teaser → join_cta
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > featured_events 为 null 时不渲染活动区块，其余区块照常输出
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > 区块键出现在 degraded 列表时隐藏该区块
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > 空活动列表同样不渲染活动区块（无空壳）
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > hero 背景图为优先加载（eager + fetchpriority=high）
+ ✓ tests/home-page.test.tsx > 首页静态渲染 > 活动卡片与空间卡片链接指向详情路由
+
+ Test Files  1 passed (1)
+      Tests  6 passed (6)
+   Start at  23:30:48
+   Duration  15.65s (transform 974ms, setup 1.08s, collect 949ms, tests 51ms, environment 5.26s, prepare 563ms)
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+EXIT_CODE=0
+
+# finished: 2026-12-09T15:31:05.813Z

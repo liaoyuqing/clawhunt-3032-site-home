@@ -1,0 +1,214 @@
+{
+  "generated_at": "2026-11-20T02:00:00Z",
+  "site": {
+    "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+    "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+    "name": "Halcyon 会员空间"
+  },
+  "hero": {
+    "eyebrow": "产业资源连接平台",
+    "title": "让会员企业在同一个空间里对接资源",
+    "subtitle": "会籍、场地、活动与商机流转一体化，帮助商务会员空间把「场地运营」升级为「资源连接」。",
+    "primary_cta": {
+      "label": "申请入会",
+      "href": "/join"
+    },
+    "secondary_cta": {
+      "label": "查看近期活动",
+      "href": "#featured-events"
+    },
+    "image": {
+      "src": "/images/hero-lobby.svg",
+      "alt": "会员空间共享中庭的示意图",
+      "width": 1600,
+      "height": 1000,
+      "sources": [
+        {
+          "src": "/images/hero-lobby.svg",
+          "width": 1600
+        },
+        {
+          "src": "/images/hero-lobby-sm.svg",
+          "width": 800
+        }
+      ]
+    }
+  },
+  "highlight_stats": {
+    "title": "平台概览",
+    "stats": [
+      {
+        "key": "members",
+        "label": "在册会员企业",
+        "value": 128,
+        "suffix": " 家",
+        "note": "覆盖 12 个行业"
+      },
+      {
+        "key": "spaces",
+        "label": "可预约空间",
+        "value": 36,
+        "suffix": " 间",
+        "note": "总面积 8,400 m²"
+      },
+      {
+        "key": "events",
+        "label": "年度活动",
+        "value": 240,
+        "suffix": " 场",
+        "note": "含闭门沙龙"
+      },
+      {
+        "key": "matches",
+        "label": "资源对接成功",
+        "value": 1860,
+        "suffix": " 次",
+        "note": "近 12 个月"
+      }
+    ]
+  },
+  "featured_events": {
+    "title": "近期活动",
+    "subtitle": "面向会员企业的闭门交流与产业对接",
+    "events": [
+      {
+        "id": "7c1f4b20-3d5a-4e6b-8a91-2f0c5d7e9a13",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "title": "先进制造供应链闭门会",
+        "summary": "18 家会员企业围绕精密加工与交付周期做一对一对接。",
+        "starts_at": "2026-12-03T06:00:00Z",
+        "ends_at": "2026-12-03T09:00:00Z",
+        "location": "A 座 3F 多功能厅",
+        "format": "offline",
+        "seats_left": 6,
+        "tags": [
+          "供应链",
+          "闭门会"
+        ],
+        "cover": {
+          "src": "/images/event-manufacturing.svg",
+          "alt": "先进制造供应链闭门会封面",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "2a9d6e84-5b3c-4f1a-9e7d-0c8b4a2f6d51",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "title": "品牌出海合规工作坊",
+        "summary": "从商标、数据合规到跨境结算，拆解出海前三件事。",
+        "starts_at": "2026-12-10T05:30:00Z",
+        "ends_at": "2026-12-10T08:30:00Z",
+        "location": "线上直播",
+        "format": "online",
+        "seats_left": 32,
+        "tags": [
+          "出海",
+          "合规"
+        ],
+        "cover": {
+          "src": "/images/event-global.svg",
+          "alt": "品牌出海合规工作坊封面",
+          "width": 800,
+          "height": 500
+        }
+      },
+      {
+        "id": "9e4b7c13-8f2a-4d6e-b5c1-3a0f7d9e2b68",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "title": "会员开放日 · 空间体验",
+        "summary": "参观新落成的路演厅与静音舱，现场办理会籍咨询。",
+        "starts_at": "2026-12-18T02:00:00Z",
+        "ends_at": "2026-12-18T09:00:00Z",
+        "location": "B 座 1F 路演厅",
+        "format": "hybrid",
+        "seats_left": 48,
+        "tags": [
+          "开放日"
+        ],
+        "cover": {
+          "src": "/images/event-openday.svg",
+          "alt": "会员开放日封面",
+          "width": 800,
+          "height": 500
+        }
+      }
+    ]
+  },
+  "space_teaser": {
+    "title": "空间推荐",
+    "subtitle": "按团队规模与场景挑选合适的空间",
+    "spaces": [
+      {
+        "slug": "lobby-lounge",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "name": "中庭会客 lounge",
+        "summary": "适合 4-8 人商务洽谈，含独立茶水与接待位。",
+        "area_sqm": 68,
+        "capacity": 8,
+        "tags": [
+          "洽谈",
+          "接待"
+        ],
+        "image": {
+          "src": "/images/space-lounge.svg",
+          "alt": "中庭会客 lounge 示意图",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "slug": "roadshow-hall",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "name": "路演厅",
+        "summary": "120 人阶梯式路演厅，配双机位直播与同传接口。",
+        "area_sqm": 320,
+        "capacity": 120,
+        "tags": [
+          "路演",
+          "直播"
+        ],
+        "image": {
+          "src": "/images/space-roadshow.svg",
+          "alt": "路演厅示意图",
+          "width": 800,
+          "height": 600
+        }
+      },
+      {
+        "slug": "quiet-pod",
+        "org_id": "0f3d9c52-4a1b-4f7e-9c2d-7b6a1e8f2c31",
+        "site_id": "5b8e2a71-6c4d-4a9f-b3e2-1d7c9a0f4e58",
+        "name": "静音舱工位",
+        "summary": "单人专注工位，按小时预约，含独立新风。",
+        "area_sqm": 12,
+        "capacity": 1,
+        "tags": [
+          "专注",
+          "按时"
+        ],
+        "image": {
+          "src": "/images/space-pod.svg",
+          "alt": "静音舱工位示意图",
+          "width": 800,
+          "height": 600
+        }
+      }
+    ]
+  },
+  "join_cta": {
+    "title": "加入会员空间，接入产业资源网络",
+    "body": "提交企业资料后，招商顾问会在 2 个工作日内联系，安排空间参观与需求对接。",
+    "cta": {
+      "label": "立即申请入会",
+      "href": "/join"
+    },
+    "note": "首期面向约 100 家会员企业开放。"
+  },
+  "degraded": []
+}
