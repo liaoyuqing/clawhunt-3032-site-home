@@ -1,8 +1,8 @@
 ﻿# AC1 375/768/1280/1920 四档截图无内容溢出（Playwright 截图 + DOM 溢出断言 + HAR）
 # cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
-# started: 2026-12-09T15:29:30.531Z
+# started: 2026-12-09T22:42:23.967Z
 
-$ node tools/shoot.mjs
+$ node tools/capture.mjs
 [PASS] 375px status=200 clientWidth=375 scrollWidth=375 overflowX=false offenders=0 consoleErrors=0 -> reports/screenshots/home-375.png
 [PASS] 768px status=200 clientWidth=768 scrollWidth=768 overflowX=false offenders=0 consoleErrors=0 -> reports/screenshots/home-768.png
 [PASS] 1280px status=200 clientWidth=1280 scrollWidth=1280 overflowX=false offenders=0 consoleErrors=0 -> reports/screenshots/home-1280.png
@@ -11,4 +11,4 @@ $ node tools/shoot.mjs
 [degraded] PASS
 EXIT_CODE=0
 
-# finished: 2026-12-09T15:29:56.300Z
+# finished: 2026-12-09T22:42:50.528Z

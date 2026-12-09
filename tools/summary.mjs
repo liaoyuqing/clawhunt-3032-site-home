@@ -19,7 +19,7 @@ const acs = [
   {
     id: "AC1",
     criterion: "375、768、1280、1920 四个宽度的首页截图均无内容溢出",
-    command: "node tools/shoot.mjs",
+    command: "node tools/capture.mjs",
     exitCode: codeOf("ac1.log"),
     evidence: [
       "reports/ac1.log",
@@ -91,7 +91,7 @@ const acs = [
     ],
     conclusion:
       (lh.performance ?? 0) >= 85
-        ? `PASS：移动端 Performance=${lh.performance}（阈值 85），Accessibility=${lh.accessibility}，BestPractices=${lh.bestPractices}，SEO=${lh.seo}`
+        ? `PASS：移动端 Performance=${lh.performance}（阈值 85，${lh.selection ?? "单次运行"}），Accessibility=${lh.accessibility}，BestPractices=${lh.bestPractices}，SEO=${lh.seo}`
         : "FAIL",
     detail: { ...lh, threshold: 85 },
   },

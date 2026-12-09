@@ -1,6 +1,6 @@
 ﻿# AC2 featured_events=null 时页面正常渲染且不出现活动区块（单元测试 + degraded 预览页取证）
 # cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
-# started: 2026-12-09T15:29:56.304Z
+# started: 2026-12-09T22:42:50.535Z
 
 $ npx --no-install vitest run tests/home-page.test.tsx --reporter=verbose
 
@@ -15,10 +15,8 @@ $ npx --no-install vitest run tests/home-page.test.tsx --reporter=verbose
 
  Test Files  1 passed (1)
       Tests  6 passed (6)
-   Start at  23:30:48
-   Duration  15.65s (transform 974ms, setup 1.08s, collect 949ms, tests 51ms, environment 5.26s, prepare 563ms)
-
-[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+   Start at  06:42:54
+   Duration  13.39s (transform 292ms, setup 565ms, collect 418ms, tests 63ms, environment 1.86s, prepare 281ms)
 EXIT_CODE=0
 
-# finished: 2026-12-09T15:31:05.813Z
+# finished: 2026-12-09T22:43:11.946Z

@@ -60,7 +60,7 @@ const review = `# 工单 3032 交付复核包（delivery-3032）
 | AC5 | 类型/测试/构建门禁 | 全量工程 | \`reports/ac5.log\`、\`reports/cleanroom.log\` | tsc 0 错、vitest 14 passed、build EXIT=0 |
 
 ## 变更文件与 commit
-- 新增 \`app/\`（page/layout/globals.css/events/spaces/join/preview-degraded/not-found）、\`components/\`（ResponsiveImage、CountUp、5 个区块）、\`lib/\`（types/sections/site-data）、\`mock/\`（2 份 JSON）、\`public/images/\`（8 张 SVG）、\`tests/\`（4 个用例文件 + setup）、\`tools/\`（shoot/lighthouse/run-evidence/summary/finalize）、\`reports/\`（AC 日志、截图、HAR、Lighthouse 报告）、README、配置文件（package.json、tsconfig.json、next.config.mjs、vitest.config.ts）
+- 新增 \`app/\`（page/layout/globals.css/events/spaces/join/preview-degraded/not-found）、\`components/\`（ResponsiveImage、CountUp、5 个区块）、\`lib/\`（types/sections/site-data）、\`mock/\`（2 份 JSON）、\`public/images/\`（8 张 SVG）、\`tests/\`（4 个用例文件 + setup）、\`tools/\`（capture/lighthouse/run-evidence/summary/finalize）、\`reports/\`（AC 日志、截图、HAR、Lighthouse 报告）、README、配置文件（package.json、tsconfig.json、next.config.mjs、vitest.config.ts）
 - commit：\`${sha}\`（\`main\`）
 
 ## 实跑命令与真实输出摘要
@@ -68,7 +68,7 @@ const review = `# 工单 3032 交付复核包（delivery-3032）
 - \`npx tsc --noEmit\`：TSC_EXIT=0
 - \`npx vitest run\`：Test Files 4 passed，Tests 14 passed，TEST_EXIT=0
 - \`npx next build\`：6 条路由（/、/preview/degraded、/join、/_not-found 静态；/events/[id]、/spaces/[slug] 按需），BUILD_EXIT=0
-- \`node tools/shoot.mjs\`：375/768/1280/1920 全 PASS，EXIT=0
+- \`node tools/capture.mjs\`：375/768/1280/1920 全 PASS，EXIT=0
 - \`node tools/lighthouse.mjs\`：Performance 97 / A11y 96 / BP 96 / SEO 100，EXIT=0
 
 ## assets.json

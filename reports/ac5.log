@@ -1,6 +1,6 @@
 ﻿# AC5 全量门禁：tsc --noEmit → vitest run → next build
 # cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
-# started: 2026-12-09T15:31:47.966Z
+# started: 2026-12-09T22:44:42.586Z
 
 $ npm run typecheck
 
@@ -16,17 +16,15 @@ $ npm test
 
  RUN  v2.1.9 E:/AI接单/Clawhunt-5/delivery/work/3032
 
- ✓ tests/sections.test.tsx (4 tests) 20ms
- ✓ tests/responsive-image.test.tsx (2 tests) 94ms
- ✓ tests/reduced-motion.test.tsx (2 tests) 128ms
- ✓ tests/home-page.test.tsx (6 tests) 257ms
+ ✓ tests/sections.test.tsx (4 tests) 14ms
+ ✓ tests/responsive-image.test.tsx (2 tests) 120ms
+ ✓ tests/reduced-motion.test.tsx (2 tests) 217ms
+ ✓ tests/home-page.test.tsx (6 tests) 90ms
 
  Test Files  4 passed (4)
       Tests  14 passed (14)
-   Start at  23:32:04
-   Duration  16.34s (transform 2.68s, setup 5.68s, collect 3.18s, tests 499ms, environment 11.41s, prepare 2.66s)
-
-[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+   Start at  06:44:50
+   Duration  12.68s (transform 859ms, setup 2.26s, collect 1.25s, tests 441ms, environment 6.39s, prepare 1.18s)
 EXIT_CODE=0
 
 $ npm run build
@@ -66,4 +64,4 @@ Route (app)                              Size     First Load JS
 ƒ  (Dynamic)  server-rendered on demand
 EXIT_CODE=0
 
-# finished: 2026-12-09T15:33:18.195Z
+# finished: 2026-12-09T22:45:56.718Z

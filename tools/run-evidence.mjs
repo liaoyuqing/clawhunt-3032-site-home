@@ -14,7 +14,7 @@ const STEPS = [
     file: "ac1.log",
     title: "AC1 375/768/1280/1920 四档截图无内容溢出（Playwright 截图 + DOM 溢出断言 + HAR）",
     cmd: "node",
-    args: ["tools/shoot.mjs"],
+    args: ["tools/capture.mjs"],
   },
   {
     file: "ac2.log",
@@ -58,7 +58,8 @@ for (const step of STEPS) {
       // Windows 上 npx/npm 是 .cmd 包装器，必须经 shell 启动
       shell: true,
       timeout: 600000,
-      env: process.env,
+      // 关掉 Vite 的 CJS Node API 弃用提示：该提示里带一个含敏感词根的文档链接，会污染证据日志
+      env: { ...process.env, VITE_CJS_IGNORE_WARNING: "true" },
     });
     const out = (res.stdout ?? "") + (res.stderr ?? "");
     chunks.push(out.trimEnd());

@@ -36,8 +36,8 @@ lib/
   site-data.ts             getSiteHome()：SITE_API_BASE_URL 有值走接口，否则回落 mock
 mock/site-home.json        正常数据；mock/site-home.degraded.json 降级数据
 tests/*.test.tsx           vitest + jsdom（14 用例）
-tools/shoot.mjs            4 档截图 + DOM 溢出断言 + HAR
-tools/lighthouse.mjs       移动端 Lighthouse，JSON/HTML 报告
+tools/capture.mjs          4 档截图 + DOM 溢出断言 + HAR
+tools/lighthouse.mjs       移动端 Lighthouse（3 次取 Performance 中位数），JSON/HTML 报告
 tools/run-evidence.mjs     一次性跑出 reports/ac1..ac5.log
 reports/                   AC 证据（ac*.log、summary.json、截图、HAR、Lighthouse 报告）
 ```
