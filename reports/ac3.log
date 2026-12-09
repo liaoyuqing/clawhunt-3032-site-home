@@ -1,6 +1,6 @@
 ﻿# AC3 prefers-reduced-motion 下数字不播放动画（单元测试）
 # cwd: E:\AI接单\Clawhunt-5\delivery\work\3032
-# started: 2026-12-09T22:43:11.948Z
+# started: 2026-12-09T23:13:33.528Z
 
 $ npx --no-install vitest run tests/reduced-motion.test.tsx --reporter=verbose
 
@@ -11,8 +11,8 @@ $ npx --no-install vitest run tests/reduced-motion.test.tsx --reporter=verbose
 
  Test Files  1 passed (1)
       Tests  2 passed (2)
-   Start at  06:43:18
-   Duration  13.19s (transform 144ms, setup 536ms, collect 105ms, tests 141ms, environment 1.67s, prepare 304ms)
+   Start at  07:13:37
+   Duration  11.75s (transform 137ms, setup 491ms, collect 81ms, tests 114ms, environment 2.10s, prepare 333ms)
 EXIT_CODE=0
 
-# finished: 2026-12-09T22:43:33.438Z
+# finished: 2026-12-09T23:13:51.896Z

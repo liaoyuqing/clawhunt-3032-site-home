@@ -1,4 +1,5 @@
 import { ResponsiveImage } from "@/components/ResponsiveImage";
+import { eventHref } from "@/lib/links";
 import type { FeaturedEventsSection } from "@/lib/types";
 
 const FORMAT_LABEL: Record<string, string> = { offline: "线下", online: "线上", hybrid: "线上线下" };
@@ -24,7 +25,7 @@ export function FeaturedEvents({ section }: { section: FeaturedEventsSection }) 
         <ul className="card-grid">
           {section.events.map((event) => (
             <li key={event.id} className="card" data-testid="event-card">
-              <a className="card__link" href={`/events/${event.id}`} data-testid={`event-link-${event.id}`}>
+              <a className="card__link" href={eventHref(event.id)} data-testid={`event-link-${event.id}`}>
                 {event.cover ? (
                   <div className="card__media">
                     <ResponsiveImage asset={event.cover} sizes="(max-width: 768px) 100vw, 380px" className="card__image" />

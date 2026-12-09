@@ -1,4 +1,5 @@
 import { ResponsiveImage } from "@/components/ResponsiveImage";
+import { spaceHref } from "@/lib/links";
 import type { SpaceTeaserSection } from "@/lib/types";
 
 export function SpaceTeaser({ section }: { section: SpaceTeaserSection }) {
@@ -14,7 +15,7 @@ export function SpaceTeaser({ section }: { section: SpaceTeaserSection }) {
         <ul className="space-grid">
           {section.spaces.map((space) => (
             <li key={space.slug} className="space" data-testid="space-card">
-              <a className="space__link" href={`/spaces/${space.slug}`} data-testid={`space-link-${space.slug}`}>
+              <a className="space__link" href={spaceHref(space.slug)} data-testid={`space-link-${space.slug}`}>
                 {space.image ? (
                   <div className="space__media">
                     <ResponsiveImage asset={space.image} sizes="(max-width: 768px) 100vw, 400px" className="space__image" />

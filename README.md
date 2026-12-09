@@ -10,7 +10,7 @@ Next.js 14 App Router + TypeScript（strict）实现的官网首页：hero → h
 ```bash
 npm install            # 依赖（registry 可用 npmmirror）
 npm run typecheck      # tsc --noEmit
-npm test               # vitest run（14 个用例）
+npm test               # vitest run（5 个文件、24 个用例）
 npm run build          # next build（静态产物）
 npx next start -p 3032 # 起生产服务，AC1/AC4 取证需要它
 ```
@@ -33,15 +33,29 @@ components/
 lib/
   types.ts                 GET /api/site/home 数据契约
   sections.ts              isSectionVisible()：null / degraded / 空列表 -> 隐藏
+  links.ts                 eventHref()/spaceHref()：详情路由段白名单 + encodeURIComponent 归一化
   site-data.ts             getSiteHome()：SITE_API_BASE_URL 有值走接口，否则回落 mock
 mock/site-home.json        正常数据；mock/site-home.degraded.json 降级数据
-tests/*.test.tsx           vitest + jsdom（14 用例）
+tests/*.test.ts(x)         vitest + jsdom（24 用例：首页/区块/计数/响应式图/路由归一化）
 tools/capture.mjs          4 档截图 + DOM 溢出断言 + HAR
 tools/lighthouse.mjs       移动端 Lighthouse（3 次取 Performance 中位数），JSON/HTML 报告
 tools/run-evidence.mjs     一次性跑出 reports/ac1..ac5.log
 reports/                   AC 证据（ac*.log、summary.json、截图、HAR、Lighthouse 报告）
 ```
 
+## 详情路由链接（`lib/links.ts`）
+
+卡片 href 不在组件里用模板串硬拼，统一走 `eventHref(id)` / `spaceHref(slug)`：
+
+| 输入 | 处理 | 输出示例 |
+| --- | --- | --- |
+| 命中 `[A-Za-z0-9._~-]{1,64}` | 原样拼进路径 | `evt-2026-spring` → `/events/evt-2026-spring` |
+| 结构安全但含特殊字符 | `encodeURIComponent` 转义 | `a/b` → `/events/a%2Fb`；`pod?x=1` → `/spaces/pod%3Fx%3D1` |
+| 空串 / 纯空白 / 超 64 字符 | 回落首页 | `""` → `/` |
+| 含 `://`、`..`、`//`、``、`:`（含 `javascript:` 等 scheme）或控制字符 | 回落首页 | `../etc/passwd` → `/` |
+
+这样即使后端下发的 `events[].id` / `spaces[].slug` 被污染，也不会拼出跨段跳转、查询串注入或 `javascript:` 伪协议链接；
+对应用例见 `tests/links.test.ts`（10 个用例，含两个组件级断言）。
 ## 数据与对接点
 
 `GET /api/site/home` 返回体见 `lib/types.ts` 的 `SiteHome`：
