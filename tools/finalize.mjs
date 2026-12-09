@@ -22,7 +22,7 @@ const assetsPath = join(root, "assets.json");
 const assets = JSON.parse(readFileSync(assetsPath, "utf8"));
 assets.github_repo_url = url;
 for (const a of assets.assets) {
-  a.url = a.url.split("PENDING_REPO_URL").join(url);
+  if (a.url) a.url = a.url.split("PENDING_REPO_URL").join(url);
   if (a.commit) a.commit = sha;
 }
 writeFileSync(assetsPath, JSON.stringify(assets, null, 2) + "\n", "utf8");
