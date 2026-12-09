@@ -10,7 +10,7 @@ tsconfig.tsbuildinfo
 REQUIREMENT.md
 session-id.txt
 assets.json
-REVIEW.md
+REVIEW*.md
 BLOCKER.md
 leadcheck/
 reports/raw/
