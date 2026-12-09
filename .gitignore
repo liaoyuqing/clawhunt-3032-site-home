@@ -6,7 +6,11 @@ tsconfig.tsbuildinfo
 .env
 .env.local
 .env.*.local
-# 工作区文件，不属于交付物
+# 工作区/内部文件，不属于交付物（提交前防线；队列推送时配合 CLAWHUNT_HONOR_GITIGNORE=1）
 REQUIREMENT.md
 session-id.txt
+assets.json
+REVIEW.md
+BLOCKER.md
+leadcheck/
 reports/raw/
